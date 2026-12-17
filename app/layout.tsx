@@ -13,6 +13,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
+  other: {
+    "google-adsense-account": "ca-pub-1698020902052743",
+  },
   title: "BuyandSellers.com",
   description: "Verified wholesale marketplace with escrow safety.",
 };
