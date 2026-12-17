@@ -36,7 +36,7 @@ export default function SiteFooter() {
       </div>
       <div className="border-t border-neutral-800">
         <div className="max-w-[1440px] mx-auto px-4 py-4 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-neutral-400">
-          <p>© {new Date().getFullYear()} BuyandSellers.com. All rights reserved.</p>
+          <p>© 2026 BuyandSellers.com. All rights reserved.</p>
           <p>Created by <span className="text-white font-semibold">Chingo</span></p>
         </div>
       </div>
