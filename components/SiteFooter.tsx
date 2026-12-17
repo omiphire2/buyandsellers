@@ -12,7 +12,6 @@ export default function SiteFooter() {
             A secure, escrow-protected wholesale marketplace connecting verified buyers and sellers across Nigeria.
           </p>
         </div>
-
         <div className="space-y-2">
           <h3 className="text-white font-semibold uppercase tracking-wider text-[11px]">Marketplace</h3>
           <ul className="space-y-1.5">
@@ -21,7 +20,6 @@ export default function SiteFooter() {
             <li><Link href="/contact" className="hover:text-green-400 transition">Contact Support</Link></li>
           </ul>
         </div>
-
         <div className="space-y-2">
           <h3 className="text-white font-semibold uppercase tracking-wider text-[11px]">Legal &amp; Escrow</h3>
           <ul className="space-y-1.5">
@@ -29,7 +27,6 @@ export default function SiteFooter() {
             <li><Link href="/terms" className="hover:text-green-400 transition">Terms of Service &amp; Escrow Rules</Link></li>
           </ul>
         </div>
-
         <div className="space-y-2">
           <h3 className="text-white font-semibold uppercase tracking-wider text-[11px]">Buyer Protection</h3>
           <p className="text-neutral-400 leading-relaxed">
@@ -37,13 +34,10 @@ export default function SiteFooter() {
           </p>
         </div>
       </div>
-
       <div className="border-t border-neutral-800">
         <div className="max-w-[1440px] mx-auto px-4 py-4 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-neutral-400">
           <p>© {new Date().getFullYear()} BuyandSellers.com. All rights reserved.</p>
-          <p>
-            Created by <span className="text-white font-semibold">Chingo</span>
-          </p>
+          <p>Created by <span className="text-white font-semibold">Chingo</span></p>
         </div>
       </div>
     </footer>
